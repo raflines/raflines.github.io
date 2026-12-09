@@ -30,6 +30,7 @@ html, body, canvas {
 
 canvas, .c3htmlwrap {
 	position: absolute;
+	z-index: 95;
 }
 
 .c3htmlwrap {

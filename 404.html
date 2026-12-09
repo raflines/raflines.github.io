@@ -48,9 +48,19 @@
           <center>
           <img width="128" src="/assets/not_found2.png" style="filter: drop-shadow(0 0 0.35rem #ffffff);"/><br><br>
           <b><font face="Times New Roman" size="5" style="color: white; vertical-align: middle;">
-      				THE REQUESTED PAGE WAS NOT FOUND.<br>
+      				the requested page was not FOUND.<br>
       		</font>
       		</center>
   		</div>
   </body>
+  
+	<script>
+		window.onload = () => {
+			currentURL = window.location.href;
+			lowerCaseURL = currentURL.toLowerCase();
+			if (currentURL != lowerCaseURL) {
+				location.replace(lowerCaseURL);
+			}
+		};
+	</script>
 </html>
